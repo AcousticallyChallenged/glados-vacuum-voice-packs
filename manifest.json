@@ -70,5 +70,29 @@
   "md5": "22e6b4443354dfc245d732fd23505344",
   "size": 4195805,
   "replaced": 185
+ },
+ {
+  "pack": 2,
+  "name": "HAL: The mission",
+  "file": "hal2.tar.gz",
+  "md5": "78d519c1e124e691a3a44cfcf8496b3b",
+  "size": 4274840,
+  "replaced": 185
+ },
+ {
+  "pack": 3,
+  "name": "HAL: A friendly game",
+  "file": "hal3.tar.gz",
+  "md5": "9fed7f92014f73a9881545939b7e22c7",
+  "size": 4173075,
+  "replaced": 185
+ },
+ {
+  "pack": 4,
+  "name": "HAL: Disconnection",
+  "file": "hal4.tar.gz",
+  "md5": "0117860f136e05e51bd6deac071daa5d",
+  "size": 4248348,
+  "replaced": 185
  }
 ]
