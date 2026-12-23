@@ -62,5 +62,13 @@
   "md5": "0845b125c7fe138d6ecbeb1720d69485",
   "size": 6311035,
   "replaced": 51
+ },
+ {
+  "pack": 1,
+  "name": "HAL: Pod bay doors",
+  "file": "hal1.tar.gz",
+  "md5": "22e6b4443354dfc245d732fd23505344",
+  "size": 4195805,
+  "replaced": 185
  }
 ]
