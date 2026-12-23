@@ -1,0 +1,66 @@
+[
+ {
+  "pack": 1,
+  "name": "Classic GLaDOS",
+  "file": "glados1.tar.gz",
+  "md5": "663d1ea588b0cc4349b8f9cc3b001ad9",
+  "size": 5478229,
+  "replaced": 51
+ },
+ {
+  "pack": 2,
+  "name": "Passive-aggressive flatmate",
+  "file": "glados2.tar.gz",
+  "md5": "667fb9622c6012d05b098394beea9811",
+  "size": 5519944,
+  "replaced": 51
+ },
+ {
+  "pack": 3,
+  "name": "Laboratory report",
+  "file": "glados3.tar.gz",
+  "md5": "4c718748c90e66e0a443390fa88797fc",
+  "size": 5793299,
+  "replaced": 51
+ },
+ {
+  "pack": 4,
+  "name": "Fake kindness",
+  "file": "glados4.tar.gz",
+  "md5": "1bf62e1b44689b91b6f0a67a848f1987",
+  "size": 5576202,
+  "replaced": 51
+ },
+ {
+  "pack": 5,
+  "name": "Public safety announcements",
+  "file": "glados5.tar.gz",
+  "md5": "9702371542a6ebd4d88a2d567ab59b14",
+  "size": 6194311,
+  "replaced": 51
+ },
+ {
+  "pack": 6,
+  "name": "Compliments, sort of",
+  "file": "glados6.tar.gz",
+  "md5": "591c634c35e8dc7455944582ad7c6cd8",
+  "size": 5887242,
+  "replaced": 51
+ },
+ {
+  "pack": 7,
+  "name": "Made-up facts",
+  "file": "glados7.tar.gz",
+  "md5": "9c2fc5b45c2a9673496784f482ece9f6",
+  "size": 6273049,
+  "replaced": 51
+ },
+ {
+  "pack": 8,
+  "name": "Old grudges",
+  "file": "glados8.tar.gz",
+  "md5": "0845b125c7fe138d6ecbeb1720d69485",
+  "size": 6311035,
+  "replaced": 51
+ }
+]
