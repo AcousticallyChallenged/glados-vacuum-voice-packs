@@ -9,3 +9,7 @@ Install with the `dreame_vacuum.vacuum_install_voice_pack` action in Home Assist
 ## HAL 9000
 
 `hal*.tar.gz` are fan-made HAL 9000 style packs. Nearly every sound is spoken in the HAL voice, using the model from [campwill/HAL-9000-Piper-TTS](https://huggingface.co/campwill/HAL-9000-Piper-TTS). Not affiliated with the film or its owners.
+
+## Mixed packs
+
+`glados-mix*.tar.gz` and `hal-mix*.tar.gz` take each moment's line from a random theme of the same character. `mixes.json` has their `md5` and `size`.
