@@ -1,0 +1,37 @@
+[
+ {
+  "name": "GLaDOS short 1",
+  "character": "GLaDOS short",
+  "file": "glados-short01.tar.gz",
+  "md5": "508056929159e0c236c97d6b770e56ed",
+  "size": 3257647
+ },
+ {
+  "name": "GLaDOS short 2",
+  "character": "GLaDOS short",
+  "file": "glados-short02.tar.gz",
+  "md5": "ebba6270a4950c2e1c4b4cf174d5953a",
+  "size": 3297133
+ },
+ {
+  "name": "GLaDOS short 3",
+  "character": "GLaDOS short",
+  "file": "glados-short03.tar.gz",
+  "md5": "05c54697d4ca8b60b938f85d5e584807",
+  "size": 3264178
+ },
+ {
+  "name": "GLaDOS short 4",
+  "character": "GLaDOS short",
+  "file": "glados-short04.tar.gz",
+  "md5": "e374e070008d2ea391f2663f9af3f35b",
+  "size": 3310439
+ },
+ {
+  "name": "GLaDOS short 5",
+  "character": "GLaDOS short",
+  "file": "glados-short05.tar.gz",
+  "md5": "5fd1f47c3a8405cfc52ffd371c22ef0b",
+  "size": 3277948
+ }
+]

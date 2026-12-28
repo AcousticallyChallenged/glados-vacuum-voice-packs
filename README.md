@@ -13,3 +13,7 @@ Install with the `dreame_vacuum.vacuum_install_voice_pack` action in Home Assist
 ## Mixed packs
 
 `glados-mix*.tar.gz` and `hal-mix*.tar.gz` take each moment's line from a random theme of the same character. `mixes.json` has their `md5` and `size`.
+
+## Short packs
+
+`glados-short*.tar.gz` are for people who have heard enough. Everyday lines are a few words each, and most error messages are cut to one or two short sentences. `short.json` has their `md5` and `size`.
